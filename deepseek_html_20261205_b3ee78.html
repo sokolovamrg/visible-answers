@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Возвращение в Visible — ответы на вопросы</title>
+<style>
+  :root{
+    --accent:#2f6f5e;        /* поменяйте на цвет бренда */
+    --accent-soft:#e8f1ee;
+    --text:#1f2328;
+    --muted:#5b6570;
+    --bg:#fafbfc;
+    --card:#ffffff;
+    --border:#e6e9ec;
+    --radius:14px;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:var(--bg); color:var(--text); line-height:1.55; font-size:16px;
+  }
+  a{color:var(--accent); text-decoration:none;}
+  a:hover{text-decoration:underline;}
+
+  .wrap{max-width:820px; margin:0 auto; padding:0 20px;}
+
+  /* Hero */
+  .hero{
+    background:linear-gradient(180deg,var(--accent-soft),transparent);
+    padding:56px 0 32px;
+  }
+  .hero h1{font-size:32px; margin:0 0 12px; line-height:1.2;}
+  .hero p{font-size:17px; color:var(--muted); margin:0 0 8px;}
+  .hero .tag{
+    display:inline-block; background:var(--accent); color:#fff;
+    font-size:13px; padding:4px 10px; border-radius:999px; margin-bottom:16px;
+  }
+
+  /* Nav */
+  nav.toc{
+    position:sticky; top:0; z-index:10; background:rgba(250,251,252,.92);
+    backdrop-filter:blur(6px); border-bottom:1px solid var(--border);
+  }
+  nav.toc ul{
+    display:flex; gap:6px; overflow-x:auto; list-style:none; margin:0;
+    padding:12px 20px; max-width:820px; margin:0 auto; scrollbar-width:none;
+  }
+  nav.toc ul::-webkit-scrollbar{display:none;}
+  nav.toc a{
+    white-space:nowrap; font-size:14px; padding:6px 10px; border-radius:999px;
+    color:var(--muted); border:1px solid transparent;
+  }
+  nav.toc a:hover{background:var(--accent-soft); color:var(--accent); text-decoration:none;}
+
+  /* Sections */
+  section{padding:40px 0; border-bottom:1px solid var(--border);}
+  section:last-of-type{border-bottom:none;}
+  h2{font-size:24px; margin:0 0 8px;}
+  .lead{color:var(--muted); margin:0 0 20px; font-size:15px;}
+
+  /* Cards */
+  .card{
+    background:var(--card); border:1px solid var(--border); border-radius:var(--radius);
+    padding:18px 20px; margin-bottom:14px;
+  }
+  .card h3{margin:0 0 6px; font-size:17px;}
+  .card p{margin:0; color:var(--muted); font-size:15px;}
+
+  .grid{display:grid; gap:14px;}
+  @media(min-width:640px){ .grid.two{grid-template-columns:1fr 1fr;} }
+
+  /* Highlight */
+  .highlight{
+    background:var(--accent-soft); border-left:4px solid var(--accent);
+    border-radius:8px; padding:14px 16px; margin:16px 0; font-size:15px;
+  }
+
+  /* Salary */
+  .salary{
+    display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin:8px 0 16px;
+  }
+  .salary .num{font-size:32px; font-weight:700; color:var(--accent);}
+  .salary .unit{color:var(--muted); font-size:15px;}
+
+  /* Accordion */
+  details{
+    background:var(--card); border:1px solid var(--border); border-radius:var(--radius);
+    padding:14px 18px; margin-bottom:10px;
+  }
+  details summary{
+    cursor:pointer; font-weight:600; list-style:none; display:flex;
+    justify-content:space-between; align-items:center;
+  }
+  details summary::-webkit-details-marker{display:none;}
+  details summary::after{content:"+"; color:var(--accent); font-size:20px;}
+  details[open] summary::after{content:"–";}
+  details .body{margin-top:10px; color:var(--muted); font-size:15px;}
+
+  /* Footer */
+  footer{padding:32px 0 48px; color:var(--muted); font-size:14px; text-align:center;}
+  footer a{font-weight:600;}
+
+  /* Pills */
+  .pills{display:flex; flex-wrap:wrap; gap:8px; margin-top:10px;}
+  .pill{
+    background:var(--card); border:1px solid var(--border); border-radius:999px;
+    padding:6px 12px; font-size:14px; color:var(--muted);
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap">
+    <span class="tag">ответы на вопросы</span>
+    <h1>Возвращение в Visible — с удовольствием и по делу</h1>
+    <p>Спасибо, что ждёте и задали эти вопросы — для меня это знак, что всё серьёзно.</p>
+    <p>Если в двух словах: хочу вернуться в понятный ритм, работать головой, принести пользу с процессами и ассистентами, сохранить доход и увидеться с вами в январе.</p>
+  </div>
+</header>
+
+<!-- NAV -->
+<nav class="toc">
+  <ul>
+    <li><a href="#tasks">Чем хочу заниматься</a></li>
+    <li><a href="#expertise">Экспертиза</a></li>
+    <li><a href="#salary">Доход</a></li>
+    <li><a href="#motivation">Мотивация</a></li>
+    <li><a href="#params">Важные параметры</a></li>
+    <li><a href="#decision">Решение</a></li>
+  </ul>
+</nav>
+
+<main class="wrap">
+
+  <!-- TASKS -->
+  <section id="tasks">
+    <h2>Чем хочу заниматься</h2>
+    <p class="lead">Что сохранить, что изменить и где вижу себя.</p>
+
+    <div class="card">
+      <h3>Сохранить</h3>
+      <p>Понятный, предсказуемый ритм и стабильность — именно поэтому я и рассматриваю Visible как островок определённости. В первый квартал с удовольствием погружусь в процессы, освежу и дополню знания под запросы компании.</p>
+    </div>
+
+    <div class="card">
+      <h3>Прямая коммуникация с ЛПР</h3>
+      <p>Круто, когда условный Костя рядом и все вопросы можно решить на месте. Это хотелось бы сохранить.</p>
+    </div>
+
+    <div class="card">
+      <h3>Изменить</h3>
+      <p>К этому вернёмся в вопросе про опыт Докзиллы — там есть что предложить.</p>
+    </div>
+
+    <div class="highlight">
+      <strong>Фокус:</strong> веду процессы в РФ-контуре, работаю больше «головой», чем менеджментом. Мои амбиции сейчас сместились в сторону экспертизы. К WW вернусь, когда встану на ноги в РФ, — не хочу перескакивать через необходимый этап.
+    </div>
+  </section>
+
+  <!-- EXPERTISE -->
+  <section id="expertise">
+    <h2>Особая экспертиза</h2>
+    <p class="lead">Что хочу реализовать и развить с учётом опыта Visible и Докзиллы.</p>
+
+    <div class="grid two">
+      <div class="card">
+        <h3>Анализ процессов документооборота</h3>
+        <p>Помню, что были сложности с согласованием документов в разных юнитах. Хочу разобраться, что мешало, и предложить удобный бизнесу процесс — не только по рекламе, но и по сопутствующим документам.</p>
+      </div>
+      <div class="card">
+        <h3>Локальные ассистенты по направлениям</h3>
+        <p>Чтобы ребята могли быстро получать ответы на верифицированных материалах — как мы делали в Докзилле. Экономит время, в том числе на анкеты для тендеров и закупок. Готова сделать и поддерживать с вашим коллегой по ИИ.</p>
+      </div>
+    </div>
+
+    <div class="highlight">
+      Любые такие инструменты должны расти из боли. Если её нет — вектор можно поменять. Сначала посмотрю на берегу, что уже есть.
+    </div>
+  </section>
+
+  <!-- SALARY -->
+  <section id="salary">
+    <h2>Ожидания по доходу</h2>
+    <p class="lead">Считаю от совокупного дохода, а не с потолка.</p>
+
+    <div class="salary">
+      <span class="num">180–195 тыс. ₽</span>
+      <span class="unit">на руки</span>
+    </div>
+
+    <div class="card">
+      <h3>Логика</h3>
+      <p>Сейчас 160 тыс. оклада + квартальные бонусы, которые при переходе теряются. В компании нет ДМС — Вы предлагали это учесть. Прошлый оклад здесь был 150 тыс., возвращаюсь с новым опытом.</p>
+    </div>
+
+    <div class="highlight">
+      Буду признательна, если обозначите вилку по роли — с удовольствием подстроюсь под ваш бюджет. Если называть ориентир мне — он выше. Структуру (фикс + бонус) готова обсуждать.
+    </div>
+  </section>
+
+  <!-- MOTIVATION -->
+  <section id="motivation">
+    <h2>Нефинансовая мотивация</h2>
+    <p class="lead">Что для меня важно помимо цифр.</p>
+
+    <div class="card">
+      <h3>Быть любимой коллегой офиса</h3>
+      <p>В Visible с этим не было проблем, полагаю, мало что поменялось. Надеюсь, что инициатива и здесь будет приветствоваться — если найду что-то смежное с правом и процессами, меня не хлопнут по рукам.</p>
+    </div>
+
+    <div class="pills">
+      <span class="pill">гибкий формат</span>
+      <span class="pill">обучение</span>
+      <span class="pill">возможность влиять на процессы</span>
+    </div>
+  </section>
+
+  <!-- PARAMS -->
+  <section id="params">
+    <h2>Важные параметры</h2>
+    <p class="lead">Отпуск, формат, дата выхода.</p>
+
+    <details>
+      <summary>Отпуск 05.02–21.02</summary>
+      <div class="body">Билеты куплены, всё забронировано. Очень жду и не смогу пропустить поездку.</div>
+    </details>
+
+    <details>
+      <summary>Формат: хочу обсудить 3/2</summary>
+      <div class="body">В вакансии указан гибрид 4/1 (раньше был 3/2). Для меня комфортнее 3/2 — готова обсудить, например, начать с 4/1 на испытательный срок, а потом пересмотреть. Ничего против офиса не имею, но надеюсь быть там не одной — помню, что зимой в пустом офисе было очень одиноко.</div>
+    </details>
+
+    <details>
+      <summary>Дата выхода: 11 января</summary>
+      <div class="body">Готова с 11 января, если ключевые коллеги для старта будут в офисе. Если надо позже — никаких проблем, продлю каникулы с радостью.</div>
+    </details>
+  </section>
+
+  <!-- DECISION -->
+  <section id="decision">
+    <h2>Решение</h2>
+    <div class="highlight">
+      <strong>Оно уже принято.</strong> Жду следующего шага.
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    Спасибо, что дочитали. На связи — <a href="mailto:you@example.com">you@example.com</a>
+  </div>
+</footer>
+
+</body>
+</html>
